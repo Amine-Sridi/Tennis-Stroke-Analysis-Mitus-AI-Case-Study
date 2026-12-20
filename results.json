@@ -1,0 +1,47 @@
+{
+  "case_2_tennis": {
+    "data": "club_zero_tennis_keypoints.csv",
+    "fps": 60,
+    "strokes": [
+      {
+        "time_s": 3.12,
+        "type": "serve"
+      },
+      {
+        "time_s": 6.73,
+        "type": "forehand"
+      },
+      {
+        "time_s": 9.82,
+        "type": "backhand"
+      },
+      {
+        "time_s": 12.98,
+        "type": "forehand"
+      },
+      {
+        "time_s": 16.32,
+        "type": "serve"
+      },
+      {
+        "time_s": 19.72,
+        "type": "backhand"
+      },
+      {
+        "time_s": 22.88,
+        "type": "forehand"
+      },
+      {
+        "time_s": 26.48,
+        "type": "forehand"
+      }
+    ],
+    "risky": [
+      {
+        "time_s": 16.32,
+        "joint": "elbow",
+        "why": "dropped elbow at contact: elbow 17 px below the shoulder line, upper arm at 61 deg from the trunk (under 90). The serve has to be finished by the forearm, which loads the inside of the elbow. The other serve in the clip reaches above the shoulder."
+      }
+    ]
+  }
+}

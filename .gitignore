@@ -1,0 +1,8 @@
+# Mixkit stock clips: free licence, not ours to redistribute (named in README)
+data/*.mp4
+# model weights (download commands in README)
+models/
+__pycache__/
+# editor tooling
+.github/modernize/
+.vscode/

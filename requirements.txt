@@ -1,0 +1,12 @@
+pandas>=2
+numpy>=1.26
+matplotlib>=3.8
+opencv-python>=4.9
+mediapipe>=1.5
+# model comparison only
+ultralytics>=8.3
+rtmlib>=0.0.16
+onnxruntime>=1.17
+torch>=2.2
+transformers>=4.49
+pillow

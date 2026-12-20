@@ -1,0 +1,106 @@
+[
+ {
+  "clip": "serve",
+  "model": "MediaPipe heavy",
+  "found_%": 97.4,
+  "glitch_%": 16.4,
+  "px_from_others": {
+   "YOLO11x-pose": 41.4,
+   "RTMPose-x": 36.2,
+   "ViTPose+-huge": 33.1
+  },
+  "contact_elbow_deg": 82.0,
+  "ms_per_frame": 87
+ },
+ {
+  "clip": "serve",
+  "model": "YOLO11x-pose",
+  "found_%": 98.1,
+  "glitch_%": 0.0,
+  "px_from_others": {
+   "MediaPipe heavy": 41.4,
+   "RTMPose-x": 12.6,
+   "ViTPose+-huge": 11.0
+  },
+  "contact_elbow_deg": 70.0,
+  "ms_per_frame": 57
+ },
+ {
+  "clip": "serve",
+  "model": "RTMPose-x",
+  "found_%": 100.0,
+  "glitch_%": 0.0,
+  "px_from_others": {
+   "MediaPipe heavy": 36.2,
+   "YOLO11x-pose": 12.6,
+   "ViTPose+-huge": 3.7
+  },
+  "contact_elbow_deg": 62.0,
+  "ms_per_frame": 1714
+ },
+ {
+  "clip": "serve",
+  "model": "ViTPose+-huge",
+  "found_%": 100.0,
+  "glitch_%": 0.0,
+  "px_from_others": {
+   "MediaPipe heavy": 33.1,
+   "YOLO11x-pose": 11.0,
+   "RTMPose-x": 3.7
+  },
+  "contact_elbow_deg": 65.0,
+  "ms_per_frame": 1310
+ },
+ {
+  "clip": "groundstroke",
+  "model": "MediaPipe heavy",
+  "found_%": 98.0,
+  "glitch_%": 0.0,
+  "px_from_others": {
+   "YOLO11x-pose": 14.6,
+   "RTMPose-x": 14.0,
+   "ViTPose+-huge": 16.5
+  },
+  "contact_elbow_deg": 144.0,
+  "ms_per_frame": 84
+ },
+ {
+  "clip": "groundstroke",
+  "model": "YOLO11x-pose",
+  "found_%": 100.0,
+  "glitch_%": 0.0,
+  "px_from_others": {
+   "MediaPipe heavy": 14.6,
+   "RTMPose-x": 9.6,
+   "ViTPose+-huge": 10.1
+  },
+  "contact_elbow_deg": 146.0,
+  "ms_per_frame": 50
+ },
+ {
+  "clip": "groundstroke",
+  "model": "RTMPose-x",
+  "found_%": 100.0,
+  "glitch_%": 0.0,
+  "px_from_others": {
+   "MediaPipe heavy": 14.0,
+   "YOLO11x-pose": 9.6,
+   "ViTPose+-huge": 3.4
+  },
+  "contact_elbow_deg": 148.0,
+  "ms_per_frame": 1500
+ },
+ {
+  "clip": "groundstroke",
+  "model": "ViTPose+-huge",
+  "found_%": 100.0,
+  "glitch_%": 0.0,
+  "px_from_others": {
+   "MediaPipe heavy": 16.5,
+   "YOLO11x-pose": 10.1,
+   "RTMPose-x": 3.4
+  },
+  "contact_elbow_deg": 148.0,
+  "ms_per_frame": 251
+ }
+]

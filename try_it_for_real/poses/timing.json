@@ -1,0 +1,10 @@
+{
+ "serve/MediaPipe heavy": 86.56814338026149,
+ "serve/YOLO11x-pose": 57.48943774633005,
+ "serve/RTMPose-x": 1713.7792859155961,
+ "serve/ViTPose+-huge": 1310.2879070422716,
+ "groundstroke/MediaPipe heavy": 84.29064989650591,
+ "groundstroke/YOLO11x-pose": 50.35972546587947,
+ "groundstroke/RTMPose-x": 1500.409299378909,
+ "groundstroke/ViTPose+-huge": 251.3868463768934
+}
