@@ -6,3 +6,5 @@ __pycache__/
 # editor tooling
 .github/modernize/
 .vscode/
+# submitted in the case form, not in the repo
+DECISION_LOG.md

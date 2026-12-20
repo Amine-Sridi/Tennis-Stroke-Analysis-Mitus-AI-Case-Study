@@ -111,7 +111,7 @@ def plot(d, strokes, risky, out="plots/strokes.png"):
 
 
 def check(strokes, risky):
-    """Self-check against what we read off the plots by hand (see DECISION_LOG.md)."""
+    """Self-check against what we read off the plots by hand (plots/zoom.png)."""
     types = [s["type"] for s in strokes]
     assert len(strokes) == 8, types
     assert types.count("serve") == 2 and types.count("backhand") == 2, types

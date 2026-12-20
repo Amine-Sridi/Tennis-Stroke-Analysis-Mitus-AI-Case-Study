@@ -3,7 +3,8 @@
 Run (from the project folder):
     python try_it_for_real/serve_contact.py 207
 The number is the contact frame, picked by eye (ball on the strings, see plots/contact_strip.png).
-Without it the script guesses "wrist at its highest", which fails on this clip (see DECISION_LOG.md).
+Without it the script guesses "wrist at its highest", which fails on this clip: it picks frame 97
+(the preparation), because the camera tilts and the arm blurs during the swing.
 Needs models/pose_landmarker_heavy.task:
     https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_heavy/float16/latest/pose_landmarker_heavy.task
 Out: try_it_for_real/plots/serve_contact.png, try_it_for_real/plots/contact_strip.png, try_it_for_real/landmarks.csv

@@ -81,7 +81,7 @@ The pipeline was also tried on free stock footage (Mixkit), as the case asks:
 
 ## Limitations
 
-**No ground truth.** The case gives no labels. Thresholds were set from this data in clear gaps between groups (see [`DECISION_LOG.md`](DECISION_LOG.md)). Forehand vs backhand is the least certain call.
+**No ground truth.** The case gives no labels. Thresholds were set from this data, in clear gaps between groups: rest noise is at most 7.4 px vs 100+ px for strokes, the serve rule has a gap of about 190 px, and the backhand rule only 14 px. Forehand vs backhand is the least certain call.
 
 **What one camera cannot see:**
 
@@ -112,7 +112,6 @@ A risk flag here is **a prompt for the coach or physio to look**, not a diagnosi
 │   ├── plots/                  # contact screenshot, model comparison grids
 │   └── poses/                  # cached model outputs, so the comparison re-runs without the models
 ├── SPOT_THE_MISTAKES.md
-├── DECISION_LOG.md
 └── requirements.txt
 ```
 
@@ -146,5 +145,5 @@ The model comparison runs ViTPose+ on a GPU if one is available. RTMPose runs on
 | Code | this repository |
 | Answer to "Spot the mistakes" | [`SPOT_THE_MISTAKES.md`](SPOT_THE_MISTAKES.md) |
 | "Try it for real" piece | [`try_it_for_real/`](try_it_for_real/) |
-| Decision log | [`DECISION_LOG.md`](DECISION_LOG.md) |
+| Decision log | submitted in the case form |
 
