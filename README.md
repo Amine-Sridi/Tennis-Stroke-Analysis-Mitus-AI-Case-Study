@@ -148,4 +148,3 @@ The model comparison runs ViTPose+ on a GPU if one is available. RTMPose runs on
 | "Try it for real" piece | [`try_it_for_real/`](try_it_for_real/) |
 | Decision log | [`DECISION_LOG.md`](DECISION_LOG.md) |
 
-<sub>Club Zero, the athlete and the injury register are fictional, made for the hiring exercise. Videos: Mixkit, free licence.</sub>
